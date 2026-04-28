@@ -1,0 +1,51 @@
+{
+  "self_reflection_method": "Rule-based reflective critique with optional expanded-query retrieval fallback and abstention",
+  "reflection_checks": [
+    "citation exists",
+    "citation refers to an available passage",
+    "answer text appears in the cited passage",
+    "answer type is compatible with the question type",
+    "cited passage has non-weak reranker score"
+  ],
+  "actions": [
+    "keep original answer if acceptable",
+    "try expanded-query retrieval if critique finds issues",
+    "revise answer if the second attempt passes reflection or has fewer issues",
+    "abstain if unresolved issues remain after reflection"
+  ],
+  "num_examples_reflected": 10,
+  "num_kept_original": 9,
+  "num_revised_after_reflection": 0,
+  "num_abstained_after_reflection": 1,
+  "num_kept_despite_issues": 0,
+  "final_retrieval_metrics_all_200": {
+    "recall@1": 0.036,
+    "recall@3": 0.0669,
+    "recall@5": 0.0749,
+    "precision@1": 0.085,
+    "precision@3": 0.075,
+    "precision@5": 0.062,
+    "mrr": 0.1148
+  },
+  "final_retrieval_metrics_answerable_only": {
+    "recall@1": 0.1265,
+    "recall@3": 0.2346,
+    "recall@5": 0.263,
+    "precision@1": 0.2982,
+    "precision@3": 0.2632,
+    "precision@5": 0.2175,
+    "mrr": 0.4026
+  },
+  "main_strengths": [
+    "Uses stable passage IDs and explicit citations.",
+    "Reranking improves top-5 evidence quality compared with hybrid retrieval.",
+    "Reflection catches citation, grounding, and answer-type problems before finalizing answers."
+  ],
+  "limitations": [
+    "The Wikipedia corpus is small, so many PopQA questions are not answerable from the corpus.",
+    "The extractive QA model may still select the wrong span from an otherwise relevant passage.",
+    "Rule-based reflection cannot fully understand all semantic errors.",
+    "Disambiguation pages can still mislead retrieval for ambiguous titles."
+  ],
+  "future_improvement": "Use a stronger instruction-following LLM or a relation-aware answer extractor, and expand the retrieval corpus to cover more Wikipedia pages."
+}

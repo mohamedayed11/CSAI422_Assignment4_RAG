@@ -1,0 +1,11 @@
+eval_id,question,gold_answers,initial_answer,initial_issues,second_answer,final_answer,decision,final_issues
+popqa_eval_0000,Who was the screenwriter for On the Town?,"Betty Comden, Basya Cohen, Adolph Green",Comden and Green [P2].,,,Comden and Green [P2].,kept_original_answer,
+popqa_eval_0001,What is the religion of Juan Soldevilla y Romero?,"Catholic Church, Roman Catholic Church, Church",Roman Catholic [P1].,,,Roman Catholic [P1].,kept_original_answer,
+popqa_eval_0002,What genre is Haddaway?,"Eurodance, Euro-dance, Euro dance",The Album [P3].,,,The Album [P3].,kept_original_answer,
+popqa_eval_0003,Who was the composer of Chances Are?,"Maurice Jarre, Maurice-Alexis Jarre",Maurice Jarre [P1].,,,Maurice Jarre [P1].,kept_original_answer,
+popqa_eval_0004,Who was the producer of The Pioneers?,"Franklyn Barrett, Walter Franklyn Barrett",Franklyn Barrett [P2].,,,Franklyn Barrett [P2].,kept_original_answer,
+popqa_eval_0005,Who was the screenwriter for The City?,"Clyde Fitch, William Clyde Fitch",Clyde Fitch [P1].,,,Clyde Fitch [P1].,kept_original_answer,
+popqa_eval_0006,In what city was Jerrold Katz born?,"Washington, D.C., Washington, Washington DC",14 July 1932 [P1].,"answer_type_mismatch_date, expected_city_but_got_date",14 July 1932 [P1].,The provided evidence is insufficient.,abstained_after_reflection,"answer_type_mismatch_date, expected_city_but_got_date, final_abstention_due_to_unresolved_issues"
+popqa_eval_0007,Who was the screenwriter for Sixteen Candles?,"John Hughes, John Hughes, Jr.",John Hughes [P1].,,,John Hughes [P1].,kept_original_answer,
+popqa_eval_0008,Who is the author of Revolution?,"Russell Brand, Russell Edward Brand",Bob Marley [P2].,,,Bob Marley [P2].,kept_original_answer,
+popqa_eval_0009,Who was the screenwriter for The Great Fire?,"Tom Bradby, Thomas Matthew Bradby",Tom Bradby [P1].,,,Tom Bradby [P1].,kept_original_answer,

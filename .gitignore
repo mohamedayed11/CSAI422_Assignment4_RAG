@@ -1,0 +1,7 @@
+.cache/
+sample_data/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+*.index
+*.npy

@@ -1,0 +1,15 @@
+{
+  "dataset_name": "akariasai/PopQA",
+  "split_used": "test",
+  "total_dataset_rows": 14267,
+  "question_column": "question",
+  "answer_column": "possible_answers",
+  "subject_column": "s_wiki_title",
+  "object_column": "obj",
+  "evaluation_subset_size": 200,
+  "random_seed": 42,
+  "corpus_source": "English Wikipedia via MediaWiki API",
+  "corpus_passages": 492,
+  "unique_wikipedia_pages": 30,
+  "passage_id_format": "wiki::<wiki_pageid>::<chunk_id>"
+}

@@ -1,0 +1,11 @@
+{
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "device": "cpu",
+  "embedding_dimension": 384,
+  "num_indexed_passages": 492,
+  "index_type": "FAISS IndexFlatIP",
+  "similarity": "cosine similarity using normalized embeddings",
+  "corpus_file": "artifacts/wiki_corpus_chunks.parquet",
+  "faiss_index_file": "artifacts/baseline_dense_faiss.index",
+  "embeddings_file": "artifacts/baseline_dense_embeddings.npy"
+}

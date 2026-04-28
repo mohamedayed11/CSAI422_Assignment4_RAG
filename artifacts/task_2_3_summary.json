@@ -1,0 +1,81 @@
+{
+  "reranker": "cross-encoder/ms-marco-MiniLM-L-6-v2",
+  "reranker_type": "cross-encoder",
+  "input_candidates": "top 30 candidates from hybrid BM25 + dense RRF retrieval",
+  "final_top_k": 5,
+  "stable_passage_ids_preserved": true,
+  "baseline_metrics_all_200": {
+    "recall@1": 0.0405,
+    "recall@3": 0.0524,
+    "recall@5": 0.0608,
+    "precision@1": 0.105,
+    "precision@3": 0.065,
+    "precision@5": 0.053,
+    "mrr": 0.1252
+  },
+  "query_expanded_metrics_all_200": {
+    "recall@1": 0.0418,
+    "recall@3": 0.0508,
+    "recall@5": 0.0586,
+    "precision@1": 0.105,
+    "precision@3": 0.0683,
+    "precision@5": 0.055,
+    "mrr": 0.1197
+  },
+  "hybrid_metrics_all_200": {
+    "recall@1": 0.0413,
+    "recall@3": 0.0527,
+    "recall@5": 0.0554,
+    "precision@1": 0.09,
+    "precision@3": 0.0567,
+    "precision@5": 0.046,
+    "mrr": 0.1097
+  },
+  "reranked_metrics_all_200": {
+    "recall@1": 0.036,
+    "recall@3": 0.0669,
+    "recall@5": 0.0749,
+    "precision@1": 0.085,
+    "precision@3": 0.075,
+    "precision@5": 0.062,
+    "mrr": 0.1148
+  },
+  "baseline_metrics_answerable_only": {
+    "recall@1": 0.142,
+    "recall@3": 0.1839,
+    "recall@5": 0.2133,
+    "precision@1": 0.3684,
+    "precision@3": 0.2281,
+    "precision@5": 0.186,
+    "mrr": 0.4392
+  },
+  "query_expanded_metrics_answerable_only": {
+    "recall@1": 0.1467,
+    "recall@3": 0.1783,
+    "recall@5": 0.2058,
+    "precision@1": 0.3684,
+    "precision@3": 0.2398,
+    "precision@5": 0.193,
+    "mrr": 0.4199
+  },
+  "hybrid_metrics_answerable_only": {
+    "recall@1": 0.1449,
+    "recall@3": 0.185,
+    "recall@5": 0.1945,
+    "precision@1": 0.3158,
+    "precision@3": 0.1988,
+    "precision@5": 0.1614,
+    "mrr": 0.3848
+  },
+  "reranked_metrics_answerable_only": {
+    "recall@1": 0.1265,
+    "recall@3": 0.2346,
+    "recall@5": 0.263,
+    "precision@1": 0.2982,
+    "precision@3": 0.2632,
+    "precision@5": 0.2175,
+    "mrr": 0.4026
+  },
+  "num_rerank_improved_mrr_cases": 11,
+  "num_rerank_hurt_mrr_cases": 8
+}

@@ -1,0 +1,48 @@
+{
+  "query_expansion_strategy": "Metadata-assisted entity and relation expansion",
+  "uses_gold_answer": false,
+  "fields_used": [
+    "question",
+    "s_wiki_title",
+    "prop"
+  ],
+  "description": "Each query was expanded using the original question, the canonical PopQA subject Wikipedia title, a simplified subject title without parentheses, the relation name, and generic relation synonyms.",
+  "baseline_metrics_all_200": {
+    "recall@1": 0.0405,
+    "recall@3": 0.0524,
+    "recall@5": 0.0608,
+    "precision@1": 0.105,
+    "precision@3": 0.065,
+    "precision@5": 0.053,
+    "mrr": 0.1252
+  },
+  "query_expanded_metrics_all_200": {
+    "recall@1": 0.0418,
+    "recall@3": 0.0508,
+    "recall@5": 0.0586,
+    "precision@1": 0.105,
+    "precision@3": 0.0683,
+    "precision@5": 0.055,
+    "mrr": 0.1197
+  },
+  "baseline_metrics_answerable_only": {
+    "recall@1": 0.142,
+    "recall@3": 0.1839,
+    "recall@5": 0.2133,
+    "precision@1": 0.3684,
+    "precision@3": 0.2281,
+    "precision@5": 0.186,
+    "mrr": 0.4392
+  },
+  "query_expanded_metrics_answerable_only": {
+    "recall@1": 0.1467,
+    "recall@3": 0.1783,
+    "recall@5": 0.2058,
+    "precision@1": 0.3684,
+    "precision@3": 0.2398,
+    "precision@5": 0.193,
+    "mrr": 0.4199
+  },
+  "num_improved_mrr_cases": 5,
+  "num_hurt_mrr_cases": 11
+}

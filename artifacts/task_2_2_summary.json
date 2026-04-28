@@ -1,0 +1,66 @@
+{
+  "hybrid_method": "BM25 + dense retrieval using Reciprocal Rank Fusion",
+  "lexical_retriever": "BM25Okapi from rank-bm25",
+  "dense_retriever": "sentence-transformers/all-MiniLM-L6-v2",
+  "fusion_method": "Reciprocal Rank Fusion",
+  "candidate_k_per_retriever": 30,
+  "final_top_k": 5,
+  "rrf_k": 60,
+  "parameter_justification": "candidate_k=30 gives each retriever enough candidates before fusion while keeping computation low. rrf_k=60 is a common smoothing value that prevents rank-1 results from completely dominating the fused score.",
+  "baseline_metrics_all_200": {
+    "recall@1": 0.0405,
+    "recall@3": 0.0524,
+    "recall@5": 0.0608,
+    "precision@1": 0.105,
+    "precision@3": 0.065,
+    "precision@5": 0.053,
+    "mrr": 0.1252
+  },
+  "query_expanded_metrics_all_200": {
+    "recall@1": 0.0418,
+    "recall@3": 0.0508,
+    "recall@5": 0.0586,
+    "precision@1": 0.105,
+    "precision@3": 0.0683,
+    "precision@5": 0.055,
+    "mrr": 0.1197
+  },
+  "hybrid_metrics_all_200": {
+    "recall@1": 0.0413,
+    "recall@3": 0.0527,
+    "recall@5": 0.0554,
+    "precision@1": 0.09,
+    "precision@3": 0.0567,
+    "precision@5": 0.046,
+    "mrr": 0.1097
+  },
+  "baseline_metrics_answerable_only": {
+    "recall@1": 0.142,
+    "recall@3": 0.1839,
+    "recall@5": 0.2133,
+    "precision@1": 0.3684,
+    "precision@3": 0.2281,
+    "precision@5": 0.186,
+    "mrr": 0.4392
+  },
+  "query_expanded_metrics_answerable_only": {
+    "recall@1": 0.1467,
+    "recall@3": 0.1783,
+    "recall@5": 0.2058,
+    "precision@1": 0.3684,
+    "precision@3": 0.2398,
+    "precision@5": 0.193,
+    "mrr": 0.4199
+  },
+  "hybrid_metrics_answerable_only": {
+    "recall@1": 0.1449,
+    "recall@3": 0.185,
+    "recall@5": 0.1945,
+    "precision@1": 0.3158,
+    "precision@3": 0.1988,
+    "precision@5": 0.1614,
+    "mrr": 0.3848
+  },
+  "num_hybrid_improved_mrr_cases": 6,
+  "num_hybrid_hurt_mrr_cases": 12
+}

@@ -1,0 +1,33 @@
+{
+  "retriever": "baseline_dense",
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "index_type": "FAISS IndexFlatIP",
+  "similarity": "cosine similarity using normalized embeddings",
+  "num_eval_questions": 200,
+  "num_answerable_in_corpus": 57,
+  "corpus_answer_coverage": 0.285,
+  "metrics_all_200_questions": {
+    "recall@1": 0.0405,
+    "recall@3": 0.0524,
+    "recall@5": 0.0608,
+    "precision@1": 0.105,
+    "precision@3": 0.065,
+    "precision@5": 0.053,
+    "mrr": 0.1252
+  },
+  "metrics_answerable_only": {
+    "recall@1": 0.142,
+    "recall@3": 0.1839,
+    "recall@5": 0.2133,
+    "precision@1": 0.3684,
+    "precision@3": 0.2281,
+    "precision@5": 0.186,
+    "mrr": 0.4392
+  },
+  "metric_definition": {
+    "relevance": "A passage is relevant if its text contains at least one accepted PopQA answer alias.",
+    "recall@k": "Number of relevant retrieved passages in top-k divided by total relevant passages found in the corpus for that question.",
+    "precision@k": "Number of relevant retrieved passages in top-k divided by k.",
+    "mrr": "Reciprocal rank of the first relevant passage in the top-5 retrieved passages."
+  }
+}

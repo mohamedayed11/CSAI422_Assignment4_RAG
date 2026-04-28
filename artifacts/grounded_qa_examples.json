@@ -1,0 +1,634 @@
+[
+  {
+    "eval_id": "popqa_eval_0000",
+    "question": "Who was the screenwriter for On the Town?",
+    "gold_answers": [
+      "Betty Comden",
+      "Basya Cohen",
+      "Adolph Green"
+    ],
+    "generated_answer": "Comden and Green [P2].",
+    "answer_source": {
+      "answer": "Comden and Green",
+      "score": 0.978719953847758,
+      "citation": "P2",
+      "passage_id": "wiki::12816415::0002"
+    },
+    "passages": [
+      {
+        "citation": "P1",
+        "passage_id": "wiki::12816415::0001",
+        "wiki_title": "On the Town (film)",
+        "chunk_id": 1,
+        "rerank_rank": 1,
+        "rerank_score": 6.447242736816406,
+        "snippet": "for film audiences. This caused Bernstein to boycott the film. The film was directed by Gene Kelly (who also choreographed) and Stanley Donen, in their directorial debut, and stars Kelly, Frank Sinatra, Betty Garrett, and Ann Miller, featuring Jules Munshin and Vera-Ellen. It was a product of the Ar"
+      },
+      {
+        "citation": "P2",
+        "passage_id": "wiki::12816415::0002",
+        "wiki_title": "On the Town (film)",
+        "chunk_id": 2,
+        "rerank_rank": 2,
+        "rerank_score": 5.830983638763428,
+        "snippet": "Musical Picture. It was also nominated for a Golden Globe Award for Best Cinematography (Color). Screenwriters Comden and Green won the Writers Guild of America Award for Best Written American Musical. In 2006, the film ranked number 19 on the American Film Institute's list of Best Musicals. In 2018"
+      },
+      {
+        "citation": "P3",
+        "passage_id": "wiki::12816415::0000",
+        "wiki_title": "On the Town (film)",
+        "chunk_id": 0,
+        "rerank_rank": 3,
+        "rerank_score": 5.648069858551025,
+        "snippet": "On the Town is a 1949 American Technicolor musical film with music by Leonard Bernstein and Roger Edens and book and lyrics by Betty Comden and Adolph Green. It is an adaptation of the Broadway stage musical of the same name produced in 1944 (which itself is an adaptation of the Jerome Robbins balle"
+      },
+      {
+        "citation": "P4",
+        "passage_id": "wiki::12816415::0008",
+        "wiki_title": "On the Town (film)",
+        "chunk_id": 8,
+        "rerank_rank": 4,
+        "rerank_score": 0.915645182132721,
+        "snippet": "on the subway, her film debut in a speaking role. Bern Hoffman has an uncredited role as the shipyard worker who sings the opening song, and reprises it at the end. Alice Pearce is the only original member of the Broadway cast to reprise her role. == Musical numbers == \"I Feel Like I'm Not Out of Be"
+      },
+      {
+        "citation": "P5",
+        "passage_id": "wiki::12816415::0007",
+        "wiki_title": "On the Town (film)",
+        "chunk_id": 7,
+        "rerank_rank": 5,
+        "rerank_score": -0.6521914005279541,
+        "snippet": "them to the ship just as the sailors' 24-hour shore leave ends. Although their future is uncertain, each couple shares one last kiss on the pier as a new batch of sailors heads out into the city for their leave. == Cast == Cast notes Carol Haney, Gene Kelly's assistant, performed with Kelly in the \""
+      }
+    ]
+  },
+  {
+    "eval_id": "popqa_eval_0001",
+    "question": "What is the religion of Juan Soldevilla y Romero?",
+    "gold_answers": [
+      "Catholic Church",
+      "Roman Catholic Church",
+      "Church",
+      "Roman Apostolic Catholic Church"
+    ],
+    "generated_answer": "Roman Catholic [P1].",
+    "answer_source": {
+      "answer": "Roman Catholic",
+      "score": 0.4499872922897339,
+      "citation": "P1",
+      "passage_id": "wiki::15031225::0000"
+    },
+    "passages": [
+      {
+        "citation": "P1",
+        "passage_id": "wiki::15031225::0000",
+        "wiki_title": "Juan Soldevila y Romero",
+        "chunk_id": 0,
+        "rerank_rank": 1,
+        "rerank_score": 7.304974555969238,
+        "snippet": "Juan Soldevila y Romero (29 October 1843 – 4 June 1923) was a Spanish Cardinal of the Roman Catholic Church who served as Archbishop of Zaragoza from 1901 until his death, and was elevated to the rank of cardinal in 1919. == Biography == Juan Soldevila y Romero was born in Fuentelapeña, and studied "
+      },
+      {
+        "citation": "P2",
+        "passage_id": "wiki::15031225::0001",
+        "wiki_title": "Juan Soldevila y Romero",
+        "chunk_id": 1,
+        "rerank_rank": 2,
+        "rerank_score": 5.451476097106934,
+        "snippet": "in the Archdiocese of Valladolid, and became secretary to the Archbishop, Cesáreo Rodrigo y Rodríguez (1875), a cathedral canon (1883), and an archpriest (1887). Along with sitting on the Provincial Junta of Beneficence and on the Diocesan Junta for the Reconstruction of Churches, he was the Royal P"
+      },
+      {
+        "citation": "P3",
+        "passage_id": "wiki::15031225::0002",
+        "wiki_title": "Juan Soldevila y Romero",
+        "chunk_id": 2,
+        "rerank_rank": 3,
+        "rerank_score": 5.145063400268555,
+        "snippet": "that region. He received his episcopal consecration on the following April 28 from Archbishop Benito Sanz y Forés, with Bishops Mariano Alguacil y Fernández and Cesáreo Rodrigo y Rodríguez. Soldevila was Apostolic Administrator of Tudela from 1889 to 1901, and was promoted to Archbishop of Zaragoza "
+      },
+      {
+        "citation": "P4",
+        "passage_id": "wiki::15031225::0003",
+        "wiki_title": "Juan Soldevila y Romero",
+        "chunk_id": 3,
+        "rerank_rank": 4,
+        "rerank_score": 4.859113693237305,
+        "snippet": "age 79, Cardinal Soldevila was assassinated by the anarchist group Los Solidarios in Zaragoza. The apparent motive for the killing was revenge for the association of the Cardinal with the 'yellow' unions at a time of open violence between anarcho-syndicalists and pistoleros including the killing of "
+      },
+      {
+        "citation": "P5",
+        "passage_id": "wiki::32374::0129",
+        "wiki_title": "Venezuela",
+        "chunk_id": 129,
+        "rerank_rank": 5,
+        "rerank_score": -8.659951210021973,
+        "snippet": "=== Literature === Venezuelan literature originated soon after the Spanish conquest of the mostly pre-literate Indigenous societies. It was originally dominated by Spanish influences. Following the rise of political literature during the war of independence, Venezuelan Romanticism, notably expounded"
+      }
+    ]
+  },
+  {
+    "eval_id": "popqa_eval_0002",
+    "question": "What genre is Haddaway?",
+    "gold_answers": [
+      "Eurodance",
+      "Euro-dance",
+      "Euro dance"
+    ],
+    "generated_answer": "The Album [P3].",
+    "answer_source": {
+      "answer": "The Album",
+      "score": 0.8665180206298828,
+      "citation": "P3",
+      "passage_id": "wiki::14506884::0002"
+    },
+    "passages": [
+      {
+        "citation": "P1",
+        "passage_id": "wiki::14506884::0000",
+        "wiki_title": "The Album (Haddaway album)",
+        "chunk_id": 0,
+        "rerank_rank": 1,
+        "rerank_score": 5.247292518615723,
+        "snippet": "The Album (also known as Haddaway in North America and L'Album in France) is the debut album by Trinidadian-German Eurodance recording artist Haddaway, released in September 1993 by Coconut Records. It includes the hit singles \"What Is Love\", \"Life\", \"I Miss You\" and \"Rock My Heart\". The lead single"
+      },
+      {
+        "citation": "P2",
+        "passage_id": "wiki::14506884::0001",
+        "wiki_title": "The Album (Haddaway album)",
+        "chunk_id": 1,
+        "rerank_rank": 2,
+        "rerank_score": 1.950475811958313,
+        "snippet": "on the evidence here, will he stop at two hits. His career-launching 'What Is Love' is the pick of the pack for sure, but there's enough upbeat and commercial house and hi-NRG here to ensure he has a run of hits. This type of album is, however, notoriously difficult to get away, as even his labelmat"
+      },
+      {
+        "citation": "P3",
+        "passage_id": "wiki::14506884::0002",
+        "wiki_title": "The Album (Haddaway album)",
+        "chunk_id": 2,
+        "rerank_rank": 3,
+        "rerank_score": 1.5856350660324097,
+        "snippet": "except \"Sing About Love\" (produced by Haddaway, Alex Trime and Walter Bee) Recorded and mixed by Gary Jones, except track 7 (mixed by Gary Jones and Henning McCoy) Track 6 remixed by The Rapino Brothers; track 12 remixed by Jones/Trime All songs on original recording published by A La Carte Music. H"
+      },
+      {
+        "citation": "P4",
+        "passage_id": "wiki::3454::0086",
+        "wiki_title": "Bangladesh",
+        "chunk_id": 86,
+        "rerank_rank": 4,
+        "rerank_score": -8.342187881469727,
+        "snippet": "CE. It includes narrative forms, song and dance forms, supra-personae forms, performances with scroll paintings, puppet theatre and processional forms. The Jatra is the most popular form of Bengali folk theatre. Apart from the various forms of Indian classical dances, including the Kathakali, Bharat"
+      },
+      {
+        "citation": "P5",
+        "passage_id": "wiki::32374::0129",
+        "wiki_title": "Venezuela",
+        "chunk_id": 129,
+        "rerank_rank": 5,
+        "rerank_score": -8.653741836547852,
+        "snippet": "=== Literature === Venezuelan literature originated soon after the Spanish conquest of the mostly pre-literate Indigenous societies. It was originally dominated by Spanish influences. Following the rise of political literature during the war of independence, Venezuelan Romanticism, notably expounded"
+      }
+    ]
+  },
+  {
+    "eval_id": "popqa_eval_0003",
+    "question": "Who was the composer of Chances Are?",
+    "gold_answers": [
+      "Maurice Jarre",
+      "Maurice-Alexis Jarre"
+    ],
+    "generated_answer": "Maurice Jarre [P1].",
+    "answer_source": {
+      "answer": "Maurice Jarre",
+      "score": 0.9768138642884878,
+      "citation": "P1",
+      "passage_id": "wiki::3028248::0000"
+    },
+    "passages": [
+      {
+        "citation": "P1",
+        "passage_id": "wiki::3028248::0000",
+        "wiki_title": "Chances Are (film)",
+        "chunk_id": 0,
+        "rerank_rank": 1,
+        "rerank_score": 7.756396770477295,
+        "snippet": "Chances Are is a 1989 American romantic fantasy comedy film directed by Emile Ardolino and starring Cybill Shepherd, Robert Downey Jr., Ryan O'Neal, and Mary Stuart Masterson in Panavision. The original music score was composed by Maurice Jarre. == Plot == Young district attorney Louis Jeffries III "
+      },
+      {
+        "citation": "P2",
+        "passage_id": "wiki::3028248::0009",
+        "wiki_title": "Chances Are (film)",
+        "chunk_id": 9,
+        "rerank_rank": 2,
+        "rerank_score": 6.841785907745361,
+        "snippet": "4 stars saying, “Chances Are is a lighthearted romance about reincarnation, told with wit and a certain irony.” === Awards and nominations === == Soundtrack == The soundtrack included the Billboard Hot 100 Top 10 single hit song \"After All\" (composed by Tom Snow and lyrics by Dean Pitchford) perform"
+      },
+      {
+        "citation": "P3",
+        "passage_id": "wiki::3028248::0008",
+        "wiki_title": "Chances Are (film)",
+        "chunk_id": 8,
+        "rerank_rank": 3,
+        "rerank_score": 1.2131569385528564,
+        "snippet": "Shepherd's first film in a number of years. Her profile had risen since she starred in the television series Moonlighting, and she made the film during a production hiatus from the series. Many scenes were filmed in Georgetown, along the National Mall, Glen Echo Park, Smithsonian museums, and other "
+      },
+      {
+        "citation": "P4",
+        "passage_id": "wiki::3028248::0007",
+        "wiki_title": "Chances Are (film)",
+        "chunk_id": 7,
+        "rerank_rank": 4,
+        "rerank_score": 1.1446183919906616,
+        "snippet": "as Alex Finch/Louis Jeffries III Ryan O'Neal as Phillip Train Mary Stuart Masterson as Miranda Jeffries Christopher McDonald as Louis Jeffries Josef Sommer as Judge Harrison Fenwick Joe Grifasi as Omar Henderson Forsythe as Ben Bradlee Fran Ryan as Mavis Talmadge James Noble as Dr. Bailey Marc McClu"
+      },
+      {
+        "citation": "P5",
+        "passage_id": "wiki::3028248::0001",
+        "wiki_title": "Chances Are (film)",
+        "chunk_id": 1,
+        "rerank_rank": 5,
+        "rerank_score": -2.0068142414093018,
+        "snippet": "Yale University, meets Alex, who works in the library but is about to graduate. After graduation, Alex heads to Washington, D.C., and reaches the offices of The Washington Post. His first attempts to meet with Ben Bradlee thwarted, he schemes his way into his office by pretending to be a delivery ma"
+      }
+    ]
+  },
+  {
+    "eval_id": "popqa_eval_0004",
+    "question": "Who was the producer of The Pioneers?",
+    "gold_answers": [
+      "Franklyn Barrett",
+      "Walter Franklyn Barrett"
+    ],
+    "generated_answer": "Franklyn Barrett [P2].",
+    "answer_source": {
+      "answer": "Franklyn Barrett",
+      "score": 0.7339075576601317,
+      "citation": "P2",
+      "passage_id": "wiki::32995532::0002"
+    },
+    "passages": [
+      {
+        "citation": "P1",
+        "passage_id": "wiki::32995532::0000",
+        "wiki_title": "The Pioneers (1916 film)",
+        "chunk_id": 0,
+        "rerank_rank": 1,
+        "rerank_score": 4.589141845703125,
+        "snippet": "The Pioneers is a 1916 Australian silent film directed by Franklyn Barrett. It is considered a lost film. The film was inspired by The Pioneer, a 1904 painting by Frederick McCubbin of the Heidelberg School movement, also known as Australian impressionism. The film was later remade by Raymond Longfo"
+      },
+      {
+        "citation": "P2",
+        "passage_id": "wiki::32995532::0002",
+        "wiki_title": "The Pioneers (1916 film)",
+        "chunk_id": 2,
+        "rerank_rank": 2,
+        "rerank_score": 4.434993743896484,
+        "snippet": "and in a studio owned by Franklyn Barrett. Rock Phillips of J. C. Williamson Ltd wrote that the film ushered a new level of professionalism in Australian filmmaking: The local productions, to date, with the exceptions of, say, half a dozen, have been absolutely ruined by - inferior acting, being bad"
+      },
+      {
+        "citation": "P3",
+        "passage_id": "wiki::32995532::0001",
+        "wiki_title": "The Pioneers (1916 film)",
+        "chunk_id": 1,
+        "rerank_rank": 3,
+        "rerank_score": 2.662684440612793,
+        "snippet": "to marry a local pub keeper, McNab, to stop him from revealing that Dan is a convict. McNab still goes to the police and Dan is arrested. Dierdre accidentally kills McNab. == Cast == Winter Hall as Dan Farrel Alma Rock Phillips as Deidre Lily Rochefort as Mary Cameron Charles Knight as Donald Camero"
+      },
+      {
+        "citation": "P4",
+        "passage_id": "wiki::32995532::0003",
+        "wiki_title": "The Pioneers (1916 film)",
+        "chunk_id": 3,
+        "rerank_rank": 4,
+        "rerank_score": 2.1980762481689453,
+        "snippet": "or her ability, then, and not till then, will Australian-made pictures hold their own with the best on the other side... The director of tho latest Australian venture in the Movie business has recognised the above, in filming... The Pioneers... Besides getting together a company of well-known player"
+      },
+      {
+        "citation": "P5",
+        "passage_id": "wiki::1343178::0011",
+        "wiki_title": "The Alamo (1960 film)",
+        "chunk_id": 11,
+        "rerank_rank": 5,
+        "rerank_score": -5.00299596786499,
+        "snippet": "two began researching the battle and preparing a draft script. They hired John Ford's son Patrick (who wrote a screenplay about the battle in 1948) as a research assistant. As the script neared completion, however, Wayne and Herbert Yates, the president of Republic Pictures, clashed over the propose"
+      }
+    ]
+  },
+  {
+    "eval_id": "popqa_eval_0005",
+    "question": "Who was the screenwriter for The City?",
+    "gold_answers": [
+      "Clyde Fitch",
+      "William Clyde Fitch"
+    ],
+    "generated_answer": "Clyde Fitch [P1].",
+    "answer_source": {
+      "answer": "Clyde Fitch",
+      "score": 0.9878274202346802,
+      "citation": "P1",
+      "passage_id": "wiki::43974763::0000"
+    },
+    "passages": [
+      {
+        "citation": "P1",
+        "passage_id": "wiki::43974763::0000",
+        "wiki_title": "The City (1916 film)",
+        "chunk_id": 0,
+        "rerank_rank": 1,
+        "rerank_score": 1.7240335941314697,
+        "snippet": "The City is a lost 1916 silent film based on Clyde Fitch's 1909 play, The City. It was distributed by the World Film Company. == Cast == Thurlow Bergen - George Rand, Jr. Riley Hatch - George Rand, Sr. (*as William Riley Hatch) Elsie Esmond - Emily Rand Bessie Wharton - Mary Hale (*Bessie E. Wharton"
+      },
+      {
+        "citation": "P2",
+        "passage_id": "wiki::12816415::0001",
+        "wiki_title": "On the Town (film)",
+        "chunk_id": 1,
+        "rerank_rank": 2,
+        "rerank_score": 0.3197118639945984,
+        "snippet": "for film audiences. This caused Bernstein to boycott the film. The film was directed by Gene Kelly (who also choreographed) and Stanley Donen, in their directorial debut, and stars Kelly, Frank Sinatra, Betty Garrett, and Ann Miller, featuring Jules Munshin and Vera-Ellen. It was a product of the Ar"
+      },
+      {
+        "citation": "P3",
+        "passage_id": "wiki::1343178::0019",
+        "wiki_title": "The Alamo (1960 film)",
+        "chunk_id": 19,
+        "rerank_rank": 3,
+        "rerank_score": -4.7860822677612305,
+        "snippet": "was used, but Ford erroneously is described as an uncredited co-director. According to many people involved in the film, Wayne was an intelligent and gifted director despite a weakness for the long-winded dialogue of James Edward Grant, his favorite screenwriter. Roberts and Olson describe his direc"
+      },
+      {
+        "citation": "P4",
+        "passage_id": "wiki::12816415::0000",
+        "wiki_title": "On the Town (film)",
+        "chunk_id": 0,
+        "rerank_rank": 4,
+        "rerank_score": -5.206638336181641,
+        "snippet": "On the Town is a 1949 American Technicolor musical film with music by Leonard Bernstein and Roger Edens and book and lyrics by Betty Comden and Adolph Green. It is an adaptation of the Broadway stage musical of the same name produced in 1944 (which itself is an adaptation of the Jerome Robbins balle"
+      },
+      {
+        "citation": "P5",
+        "passage_id": "wiki::1151726::0000",
+        "wiki_title": "Being Human (1994 film)",
+        "chunk_id": 0,
+        "rerank_rank": 5,
+        "rerank_score": -5.723811149597168,
+        "snippet": "Being Human is a 1994 comedy-drama film written and directed by Bill Forsyth and starring Robin Williams, John Turturro, Bill Nighy, Vincent D'Onofrio, Robert Carlyle, Theresa Russell and Ewan McGregor in his feature-film debut. An international co-production of the United Kingdom and Japan, the fil"
+      }
+    ]
+  },
+  {
+    "eval_id": "popqa_eval_0006",
+    "question": "In what city was Jerrold Katz born?",
+    "gold_answers": [
+      "Washington, D.C.",
+      "Washington",
+      "Washington DC",
+      "Washington, DC",
+      "DC",
+      "D.C.",
+      "District of Columbia",
+      "Washington, District of Columbia",
+      "Washington D.C.",
+      "The District"
+    ],
+    "generated_answer": "14 July 1932 [P1].",
+    "answer_source": {
+      "answer": "14 July 1932",
+      "score": 0.3678804636001587,
+      "citation": "P1",
+      "passage_id": "wiki::7826169::0000"
+    },
+    "passages": [
+      {
+        "citation": "P1",
+        "passage_id": "wiki::7826169::0000",
+        "wiki_title": "Jerrold Katz",
+        "chunk_id": 0,
+        "rerank_rank": 1,
+        "rerank_score": 5.317298889160156,
+        "snippet": "Jerrold Jacob Katz (14 July 1932 – 7 February 2002) was an American philosopher and linguist. == Biography == After receiving a PhD in philosophy from Princeton University in 1960, Katz became a research associate in linguistics at the Massachusetts Institute of Technology in 1961. He was appointed "
+      },
+      {
+        "citation": "P2",
+        "passage_id": "wiki::7826169::0001",
+        "wiki_title": "Jerrold Katz",
+        "chunk_id": 1,
+        "rerank_rank": 2,
+        "rerank_score": -0.9856488704681396,
+        "snippet": "Katz was a staunch defender of rationalism (although not in a Cartesian/Fregean sense) and the metaphysical import of \"essences\". He argued extensively against the dominance of empiricism. Katz also argued, against W. V. O. Quine, that the analytic–synthetic distinction could be founded on syntactic"
+      },
+      {
+        "citation": "P3",
+        "passage_id": "wiki::8451873::0000",
+        "wiki_title": "Michael Woolston Ash",
+        "chunk_id": 0,
+        "rerank_rank": 3,
+        "rerank_score": -8.048820495605469,
+        "snippet": "Michael Woolston Ash (March 5, 1789 – December 14, 1858) was an American politician who served as a Jacksonian member of the U.S. House of Representatives for Pennsylvania's 3rd congressional district from 1835 to 1837. Ash was born in Philadelphia. He studied law, was admitted to the bar on June 21"
+      },
+      {
+        "citation": "P4",
+        "passage_id": "wiki::2314977::0000",
+        "wiki_title": "John Andrew Martin",
+        "chunk_id": 0,
+        "rerank_rank": 4,
+        "rerank_score": -9.438230514526367,
+        "snippet": "John Andrew Martin (April 10, 1868 – December 23, 1939) was an American journalist, attorney, soldier, and politician, who represented Colorado in the U.S. House of Representatives for two terms from 1909 to 1913, then three more terms from 1933 to 1939. He recruited troops and commanded the 115th S"
+      },
+      {
+        "citation": "P5",
+        "passage_id": "wiki::1653787::0000",
+        "wiki_title": "Felix Walker (American politician)",
+        "chunk_id": 0,
+        "rerank_rank": 5,
+        "rerank_score": -9.569497108459473,
+        "snippet": "Felix Walker (July 19, 1753 – 1828) was a Democratic-Republican U.S. Congressman from North Carolina between 1817 and 1823. Walker was born near the Potomac River in what was then Hampshire County, Virginia, now part of West Virginia. His family moved to near Columbia, South Carolina, and then to Li"
+      }
+    ]
+  },
+  {
+    "eval_id": "popqa_eval_0007",
+    "question": "Who was the screenwriter for Sixteen Candles?",
+    "gold_answers": [
+      "John Hughes",
+      "John Hughes, Jr."
+    ],
+    "generated_answer": "John Hughes [P1].",
+    "answer_source": {
+      "answer": "John Hughes",
+      "score": 0.9912806749343872,
+      "citation": "P1",
+      "passage_id": "wiki::685977::0000"
+    },
+    "passages": [
+      {
+        "citation": "P1",
+        "passage_id": "wiki::685977::0000",
+        "wiki_title": "Sixteen Candles",
+        "chunk_id": 0,
+        "rerank_rank": 1,
+        "rerank_score": 7.701140403747559,
+        "snippet": "Sixteen Candles is a 1984 American coming-of-age teen comedy film starring Molly Ringwald, Michael Schoeffling, and Anthony Michael Hall. Written and directed by John Hughes in his directorial debut, it was the first in a string of films Hughes would direct, centering on teenage life. The film follo"
+      },
+      {
+        "citation": "P2",
+        "passage_id": "wiki::685977::0008",
+        "wiki_title": "Sixteen Candles",
+        "chunk_id": 8,
+        "rerank_rank": 2,
+        "rerank_score": 6.904173374176025,
+        "snippet": "kiss. == Cast == == Production == === Development === John Hughes originally wrote Sixteen Candles in 1982 as a low-budget production which A&M Films agreed to finance for $1 million. The film went into turnaround, but Hughes attracted more interest in his screenplays after writing the successful fi"
+      },
+      {
+        "citation": "P3",
+        "passage_id": "wiki::685977::0018",
+        "wiki_title": "Sixteen Candles",
+        "chunk_id": 18,
+        "rerank_rank": 3,
+        "rerank_score": 5.69814395904541,
+        "snippet": "that is a lie.\" Pauline Kael wrote in The New Yorker, \"It doesn't amount to much, and it's certainly not to be confused with a work of art or a work of any depth, but the young writer-director John Hughes has a knack for making you like the high-school age characters better each time you hear them t"
+      },
+      {
+        "citation": "P4",
+        "passage_id": "wiki::685977::0011",
+        "wiki_title": "Sixteen Candles",
+        "chunk_id": 11,
+        "rerank_rank": 4,
+        "rerank_score": 5.401213645935059,
+        "snippet": "human being. I knew right at that moment that I'd found my geek.\" Paul Dooley initially turned down the role of Sam's father as he was in it initially for two or three minutes and the last two or three minutes, then finally Hughes called him told he wrote the scene in the middle of the film so that "
+      },
+      {
+        "citation": "P5",
+        "passage_id": "wiki::685977::0024",
+        "wiki_title": "Sixteen Candles",
+        "chunk_id": 24,
+        "rerank_rank": 5,
+        "rerank_score": 4.904341697692871,
+        "snippet": "High School Movies\". == Proposed sequel == In 2003, USA Network was reportedly developing a sequel to the film produced by Buffy Shutt and Kathy Jones. In 2005, Ringwald was said to be producing a sequel after having turned down previous offers. \"I couldn't see how it would work. Now, it seems right"
+      }
+    ]
+  },
+  {
+    "eval_id": "popqa_eval_0008",
+    "question": "Who is the author of Revolution?",
+    "gold_answers": [
+      "Russell Brand",
+      "Russell Edward Brand"
+    ],
+    "generated_answer": "Bob Marley [P2].",
+    "answer_source": {
+      "answer": "Bob Marley",
+      "score": 0.7782065868377686,
+      "citation": "P2",
+      "passage_id": "wiki::563646::0008"
+    },
+    "passages": [
+      {
+        "citation": "P1",
+        "passage_id": "wiki::563646::0000",
+        "wiki_title": "Revolution (disambiguation)",
+        "chunk_id": 0,
+        "rerank_rank": 1,
+        "rerank_score": 4.304668426513672,
+        "snippet": "A revolution is a drastic political or social change that usually occurs relatively quickly. Revolution may also refer to: == Aviation == Warner Revolution I, an American homebuilt aircraft design Warner Revolution II, an American homebuilt aircraft design == Books == Revolution (Brand book), by Rus"
+      },
+      {
+        "citation": "P2",
+        "passage_id": "wiki::563646::0008",
+        "wiki_title": "Revolution (disambiguation)",
+        "chunk_id": 8,
+        "rerank_rank": 2,
+        "rerank_score": 1.8095872402191162,
+        "snippet": "Bob Marley from Natty Dread \"Revolution\", by Built to Spill from Ultimate Alternative Wavers \"Revolution\", by Cathedral from Caravan Beyond Redemption \"Revolution\", by Dennis Brown \"Revolution\", by Doug Wimbish from CinemaSonics \"Revolution\", by Eric Clapton from Back Home \"Revolution\", by Flogging "
+      },
+      {
+        "citation": "P3",
+        "passage_id": "wiki::563646::0009",
+        "wiki_title": "Revolution (disambiguation)",
+        "chunk_id": 9,
+        "rerank_rank": 3,
+        "rerank_score": 1.7942938804626465,
+        "snippet": "by Public Enemy from New Whirl Odor \"Revolution\", by R.E.M. from the soundtrack Batman & Robin and their documentary video Road Movie \"Revolution\", by Robbie Williams from Escapology \"Revolution\", by Rogue Traders from We Know What You're Up To \"Revolution\", by Spacemen 3 from Playing with Fire \"Rev"
+      },
+      {
+        "citation": "P4",
+        "passage_id": "wiki::563646::0003",
+        "wiki_title": "Revolution (disambiguation)",
+        "chunk_id": 3,
+        "rerank_rank": 4,
+        "rerank_score": 0.8608511686325073,
+        "snippet": "documentary film by Jack O'Connell made in San Francisco Révolution, a 1985 French adult film directed by José Bénazéraf Revolution (1985 film), a film about a New York fur trapper during the American Revolutionary War Revolution!! (1989), a comic re-enactment of the French Revolution by the Nationa"
+      },
+      {
+        "citation": "P5",
+        "passage_id": "wiki::563646::0010",
+        "wiki_title": "Revolution (disambiguation)",
+        "chunk_id": 10,
+        "rerank_rank": 5,
+        "rerank_score": 0.6259526014328003,
+        "snippet": "the sessions for Standing on the Shoulder of Giants \"The Revolution\" (Exile Tribe song) \"The Revolution\", by Attack Attack! from This Means War \"The Revolution\", by BT from the soundtrack Lara Croft: Tomb Raider \"The Revolution\", by Chris de Burgh from The Getaway \"The Revolution\", by Coolio from Ga"
+      }
+    ]
+  },
+  {
+    "eval_id": "popqa_eval_0009",
+    "question": "Who was the screenwriter for The Great Fire?",
+    "gold_answers": [
+      "Tom Bradby",
+      "Thomas Matthew Bradby"
+    ],
+    "generated_answer": "Tom Bradby [P1].",
+    "answer_source": {
+      "answer": "Tom Bradby",
+      "score": 0.9990006550215185,
+      "citation": "P1",
+      "passage_id": "wiki::44140165::0000"
+    },
+    "passages": [
+      {
+        "citation": "P1",
+        "passage_id": "wiki::44140165::0000",
+        "wiki_title": "The Great Fire (TV series)",
+        "chunk_id": 0,
+        "rerank_rank": 1,
+        "rerank_score": 5.913906574249268,
+        "snippet": "The Great Fire is a four-part television drama first shown on ITV from 16 October to 6 November 2014. It is set during the Great Fire of London in England in 1666. It was written by Tom Bradby and produced by Ecosse Films. Each hour-long (including commercial breaks) episode is set in one day of the"
+      },
+      {
+        "citation": "P2",
+        "passage_id": "wiki::44140165::0003",
+        "wiki_title": "The Great Fire (TV series)",
+        "chunk_id": 3,
+        "rerank_rank": 2,
+        "rerank_score": 2.4724106788635254,
+        "snippet": "The Guardian was moderately positive, describing it as, 'decent enough drama, if not quite as great as its title would like it to be, and it is lifted by a fine cast, particularly Charles Dance as the sinister intelligence officer Lord Denton.' The Independent also praised the cast, but said the ser"
+      },
+      {
+        "citation": "P3",
+        "passage_id": "wiki::44140165::0002",
+        "wiki_title": "The Great Fire (TV series)",
+        "chunk_id": 2,
+        "rerank_rank": 3,
+        "rerank_score": 2.044520616531372,
+        "snippet": "as Samuel Pepys Perdita Weeks as Elizabeth Pepys, Samuel's wife Oliver Jackson-Cohen as James, Duke of York (the King's brother, the future King James II of England) Charles Dance as Lord Denton, the King's (fictional) spymaster Nicholas Blane as Thomas Bloodworth, Lord Mayor of London Andrew Tierna"
+      },
+      {
+        "citation": "P4",
+        "passage_id": "wiki::44140165::0001",
+        "wiki_title": "The Great Fire (TV series)",
+        "chunk_id": 1,
+        "rerank_rank": 4,
+        "rerank_score": 1.3181382417678833,
+        "snippet": "shown as starting when Farriner's daughter left the oven's stoke-hatch open and its fire ejected a hot ember which ignited loose straw on the wooden floor. It suggests Farriner had a contract to supply baked goods to the Royal Navy and was suffering financial difficulties as a result of their persis"
+      },
+      {
+        "citation": "P5",
+        "passage_id": "wiki::12816415::0001",
+        "wiki_title": "On the Town (film)",
+        "chunk_id": 1,
+        "rerank_rank": 5,
+        "rerank_score": -2.8028202056884766,
+        "snippet": "for film audiences. This caused Bernstein to boycott the film. The film was directed by Gene Kelly (who also choreographed) and Stanley Donen, in their directorial debut, and stars Kelly, Frank Sinatra, Betty Garrett, and Ann Miller, featuring Jules Munshin and Vera-Ellen. It was a product of the Ar"
+      }
+    ]
+  }
+]

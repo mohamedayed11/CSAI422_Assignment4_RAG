@@ -1,0 +1,14 @@
+datasets
+pandas
+numpy
+tqdm
+requests
+scikit-learn
+sentence-transformers
+faiss-cpu
+rank-bm25
+transformers
+accelerate
+torch
+pyarrow
+tabulate

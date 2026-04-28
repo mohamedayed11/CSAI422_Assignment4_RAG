@@ -1,0 +1,16 @@
+{
+  "num_error_cases_analyzed": 5,
+  "recurring_failure_modes": [
+    "The generator sometimes extracts the wrong span even when the correct passage is retrieved.",
+    "Ambiguous entity titles can cause retrieval to return a disambiguation page rather than the intended page.",
+    "Some passages contain related evidence but not the exact requested relation, causing incomplete or unsupported answers.",
+    "Exact-match evaluation can underestimate semantically correct answers when aliases differ."
+  ],
+  "main_fixes": [
+    "Use stronger generation or extractive QA models.",
+    "Use relation-aware answer validation.",
+    "Add entity disambiguation using PopQA metadata.",
+    "Trigger additional retrieval when evidence is weak or from a disambiguation page.",
+    "Use alias-aware normalization for evaluation."
+  ]
+}
